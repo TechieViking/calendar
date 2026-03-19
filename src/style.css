@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #1b0d07;
+  color: white;
+}
+
+#app {
+  padding: 10px;
+}
+
+/* ---------- title ---------- */
+
+.title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+/* ---------- today card ---------- */
+
+.today-card {
+  background: #d65242;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 10px;
+}
+
+.today-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.today-main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.today-big {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.today-small {
+  font-size: 12px;
+}
+
+/* ---------- calendar ---------- */
+
+.header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-top: 10px;
+}
+
+.header div {
+  text-align: center;
+  color: #ff7a6a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.cell {
+  background: #2a140d;
+  border-radius: 12px;
+  padding: 6px;
+  min-height: 65px;
+  cursor: pointer;
+}
+
+.cell b {
+  font-size: 14px;
+}
+
+.name {
+  font-size: 10px;
+  color: #ddd;
+}
+
+/* selected day */
+
+.selected {
+  background: #0f3b2e;
+  border: 2px solid #22c55e;
+}
+
+/* ---------- bottom sheet ---------- */
+
+.sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 0;
+
+  background: rgba(0,0,0,0.6);
+
+  display: flex;
+  align-items: flex-end;
+}
+
+.sheet-box {
+  background: #2a140d;
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+  padding: 15px;
+}
+
+.sheet-date {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* cards */
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sheet-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-btn {
+  font-size: 18px;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  background: #3b1f0f;
+}
+.sheet-card {
+  padding: 15px;
+  border-radius: 14px;
+  margin-top: 10px;
+}
+
+.red {
+  background: #e64b3c;
+}
+
+.green {
+  background: #0f3b2e;
+}
+
+.orange {
+  background: #3b1f0f;
+}
+
+.big {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+.title button {
+  background: #3b1f0f;
+  color: white;
+  border: none;
+  margin: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.sheet-box {
+  background: #2a140d;
+  width: 100%;
+  border-radius: 25px 25px 0 0;
+  padding: 15px;
+}
+
+.drag {
+  width: 40px;
+  height: 4px;
+  background: #777;
+  margin: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.sheet-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sheet-date {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.red {
+  background: #e64b3c;
+}
+
+.dark {
+  background: #3b1f0f;
+}
+
+.brown {
+  background: #3b1f0f;
+}
+
+.green {
+  background: #0f3b2e;
+}
+
+.label {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.sheet-footer {
+  text-align: center;
+  margin-top: 10px;
+  opacity: 0.6;
+}
+.selected {
+  background: #0f3b2e;
+  border: 2px solid #22c55e;
+}
